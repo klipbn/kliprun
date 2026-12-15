@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/klipbn/kliprun/releases/download/v1.2.3/KlipRun-1.2.3-macos-arm64.zip"><strong>↓ Download KlipRun 1.2.3 for Mac</strong></a>
+  <a href="https://github.com/klipbn/kliprun/releases/download/v1.2.4/KlipRun-1.2.4-macos-arm64.zip"><strong>↓ Download KlipRun 1.2.4 for Mac</strong></a>
   &nbsp; · &nbsp; <a href="https://github.com/klipbn/kliprun/releases/latest">Release notes &amp; SHA-256</a>
   &nbsp; · &nbsp; <a href="https://github.com/klipbn/kliprun/issues">Support</a>
   <br>
@@ -48,7 +48,10 @@
 
 Prepare for a call with notes, a report or a project folder. During the conversation, ask for a reply or summarize decisions and next steps. Each suggestion keeps its question, timestamp, agent, model and the files consulted.
 
-- **Models** lets you switch agents between replies while listening. Whisper transcribes audio locally on macOS 13.3 or later after a one-time model download.
+- **Models** remembers your model and reasoning effort for each agent. Switch between replies while listening. For OpenCode, choose a model before setting **Effort**. Antigravity includes the level in its model ID.
+- Click **Analyze** beside a line in **Transcript** to see an explanation and a suggested response in **Replies**. **Auto answers** waits for a brief pause and combines parts of longer questions.
+- Live Assistant stays above the main KlipRun window when you switch back. **Pin** keeps it above other apps too.
+- Whisper transcribes audio locally on macOS 13.3 or later after a one-time model download.
 - **Sources** lets the selected agent request relevant passages from the files you review. Choose **Study excerpts only** to limit source sharing to the displayed excerpts.
 - **Project** and **Calendar** bring back saved meetings. Search answers, export text or select several meetings as context for a follow-up.
 
