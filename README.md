@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/klipbn/kliprun/releases/download/v1.2.4/KlipRun-1.2.4-macos-arm64.zip"><strong>↓ Download KlipRun 1.2.4 for Mac</strong></a>
+  <a href="https://github.com/klipbn/kliprun/releases/download/v1.2.5/KlipRun-1.2.5-macos-arm64.zip"><strong>↓ Download KlipRun 1.2.5 for Mac</strong></a>
   &nbsp; · &nbsp; <a href="https://github.com/klipbn/kliprun/releases/latest">Release notes &amp; SHA-256</a>
   &nbsp; · &nbsp; <a href="https://github.com/klipbn/kliprun/issues">Support</a>
   <br>
@@ -48,6 +48,8 @@
 
 Prepare for a call with notes, a report or a project folder. During the conversation, ask for a reply or summarize decisions and next steps. Each suggestion keeps its question, timestamp, agent, model and the files consulted.
 
+- **Calendar → Connect calendar** shows your CalDAV schedule for the selected day. Enter your HTTPS server and credentials or choose **Import env…**. KlipRun stores the connection in macOS Keychain and reads one calendar. The gear beside the schedule lets you switch calendars or disconnect.
+- Pick an event to fill in its title, time, location and description. Review the context, then choose **Start listening** when ready. **Save** links your local notes to the event. Click it again to reopen the notes. Your calendar stays unchanged.
 - **Models** remembers your model and reasoning effort for each agent. Switch between replies while listening. For OpenCode, choose a model before setting **Effort**. Antigravity includes the level in its model ID.
 - Click **Analyze** beside a line in **Transcript** to see an explanation and a suggested response in **Replies**. **Auto answers** waits for a brief pause and combines parts of longer questions.
 - Live Assistant stays above the main KlipRun window when you switch back. **Pin** keeps it above other apps too.
