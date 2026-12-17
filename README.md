@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/klipbn/kliprun/releases/download/v1.2.7/KlipRun-1.2.7-macos-arm64.zip"><strong>↓ Download KlipRun 1.2.7 for Mac</strong></a>
+  <a href="https://github.com/klipbn/kliprun/releases/download/v1.2.8/KlipRun-1.2.8-macos-arm64.zip"><strong>↓ Download KlipRun 1.2.8 for Mac</strong></a>
   &nbsp; · &nbsp; <a href="https://github.com/klipbn/kliprun/releases/latest">Release notes &amp; SHA-256</a>
   &nbsp; · &nbsp; <a href="https://github.com/klipbn/kliprun/issues">Support</a>
   <br>
@@ -47,6 +47,8 @@ If the OpenCode service is unavailable, KlipRun reads saved history from the loc
 | **[Files & Git](assets/git-changes.png)** | **[Usage](assets/usage.png)** |
 | [![A file diff and changes ready to stage](assets/git-changes.png)](assets/git-changes.png) | [![Token activity and usage across agents and projects](assets/usage.png)](assets/usage.png) |
 | Review a diff, stage files and commit. Git features require the macOS Command Line Tools. | Check provider limits and compare token activity by project, agent or model. |
+
+**Organize sessions.** Click **Add to project** or the project in a row. Choose **New project… → Create & move** to put the session in a new project immediately. To move several sessions, select them and press **M**. Use **View** to open the destination or **Undo** to restore the previous projects and groups. Your files stay in place.
 
 **Make recurring work easier.** Schedule a routine in Automations and read its report in the Inbox. Pin an important session or follow a notification back to the work that needs you.
 
