@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/klipbn/kliprun/releases/download/v1.2.6/KlipRun-1.2.6-macos-arm64.zip"><strong>↓ Download KlipRun 1.2.6 for Mac</strong></a>
+  <a href="https://github.com/klipbn/kliprun/releases/download/v1.2.7/KlipRun-1.2.7-macos-arm64.zip"><strong>↓ Download KlipRun 1.2.7 for Mac</strong></a>
   &nbsp; · &nbsp; <a href="https://github.com/klipbn/kliprun/releases/latest">Release notes &amp; SHA-256</a>
   &nbsp; · &nbsp; <a href="https://github.com/klipbn/kliprun/issues">Support</a>
   <br>
@@ -29,6 +29,12 @@
 [Claude Code](https://code.claude.com/docs/en/overview) · [Codex](https://developers.openai.com/codex/cli/) · [OpenCode](https://opencode.ai/) · [Antigravity](https://antigravity.google/)
 
 > **Updating from 1.2.2 or earlier?** If the old update check fails, quit KlipRun and replace the app in Applications once. Starting with 1.2.3, **Check for Updates** uses this repository.
+
+### OpenCode 2
+
+Open **Sessions** and choose **OpenCode** to find and resume a saved conversation. Migrated sessions appear once. For new tabs and resumed OpenCode 2 sessions, KlipRun looks for `opencode2` first, then `opencode`. You can choose a specific CLI in **Settings → Agents → OpenCode**.
+
+If the OpenCode service is unavailable, KlipRun reads saved history from the local database. Open terminal cards show **Status unknown** and usage may be incomplete until the service reconnects.
 
 ## A day in KlipRun
 
