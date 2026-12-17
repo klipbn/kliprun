@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/klipbn/kliprun/releases/download/v1.2.5/KlipRun-1.2.5-macos-arm64.zip"><strong>↓ Download KlipRun 1.2.5 for Mac</strong></a>
+  <a href="https://github.com/klipbn/kliprun/releases/download/v1.2.6/KlipRun-1.2.6-macos-arm64.zip"><strong>↓ Download KlipRun 1.2.6 for Mac</strong></a>
   &nbsp; · &nbsp; <a href="https://github.com/klipbn/kliprun/releases/latest">Release notes &amp; SHA-256</a>
   &nbsp; · &nbsp; <a href="https://github.com/klipbn/kliprun/issues">Support</a>
   <br>
@@ -46,16 +46,18 @@
 
 ## Live Assistant
 
-Prepare for a call with notes, a report or a project folder. During the conversation, ask for a reply or summarize decisions and next steps. Each suggestion keeps its question, timestamp, agent, model and the files consulted.
+One window follows the meeting: pick it, prepare, listen, then review the result. The latest suggested reply stays large in one place, with the transcript beside it.
 
-- **Calendar → Connect calendar** shows your CalDAV schedule for the selected day. Enter your HTTPS server and credentials or choose **Import env…**. KlipRun stores the connection in macOS Keychain and reads one calendar. The gear beside the schedule lets you switch calendars or disconnect.
-- Pick an event to fill in its title, time, location and description. Review the context, then choose **Start listening** when ready. **Save** links your local notes to the event. Click it again to reopen the notes. Your calendar stays unchanged.
-- **Models** remembers your model and reasoning effort for each agent. Switch between replies while listening. For OpenCode, choose a model before setting **Effort**. Antigravity includes the level in its model ID.
-- Click **Analyze** beside a line in **Transcript** to see an explanation and a suggested response in **Replies**. **Auto answers** waits for a brief pause and combines parts of longer questions.
-- Live Assistant stays above the main KlipRun window when you switch back. **Pin** keeps it above other apps too.
+- **Meetings** shows your day and everything you saved. Search transcripts and replies, filter by project, or select several meetings as context for a follow-up. You can open saved meetings while you listen.
+- **Connect calendar** adds your CalDAV schedule. Enter your HTTPS server and credentials or choose **Import env…**. KlipRun stores the connection in macOS Keychain and reads one calendar. Pick an event to fill in its title, time, location and description. Your calendar stays unchanged.
+- **Prepare** keeps your notes, reports or a project folder together. Ask for a brief before the call. The agent reads relevant passages from the files you add. Choose **Share excerpts only** to limit it to the displayed excerpts.
+- **Live** suggests a reply to the latest question or answers one you type yourself. Point at any line in the transcript and click **Answer** for an explanation and a possible response. **Auto answers** waits for a brief pause and combines parts of longer questions.
+- **Review** summarizes decisions and next steps. Edit the summary, action items, notes and transcript in place, then click **Save** or export text.
+- The bottom bar holds the recording controls, audio source and agent. It remembers your model and reasoning effort for each agent, and you can switch while listening. For OpenCode, choose a model before setting **Effort**. Antigravity includes the level in its model ID.
+- Live Assistant stays above the main KlipRun window when you switch back. **Keep on top** holds it above other apps too.
 - Whisper transcribes audio locally on macOS 13.3 or later after a one-time model download.
-- **Sources** lets the selected agent request relevant passages from the files you review. Choose **Study excerpts only** to limit source sharing to the displayed excerpts.
-- **Project** and **Calendar** bring back saved meetings. Search answers, export text or select several meetings as context for a follow-up.
+
+Each suggestion keeps its question, timestamp, agent, model and the files consulted.
 
 Get consent before recording. KlipRun does not save audio. The selected CLI and its provider receive meeting text and permitted source content when you request assistance or enable automatic answers. They may retain that data.
 
