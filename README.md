@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/klipbn/kliprun/releases/download/v1.2.9/KlipRun-1.2.9-macos-arm64.zip"><strong>↓ Download KlipRun 1.2.9 for Mac</strong></a>
+  <a href="https://github.com/klipbn/kliprun/releases/download/v1.2.10/KlipRun-1.2.10-macos-arm64.zip"><strong>↓ Download KlipRun 1.2.10 for Mac</strong></a>
   &nbsp; · &nbsp; <a href="https://github.com/klipbn/kliprun/releases/latest">Release notes &amp; SHA-256</a>
   &nbsp; · &nbsp; <a href="https://github.com/klipbn/kliprun/issues">Support</a>
   <br>
@@ -50,7 +50,17 @@ If the OpenCode service is unavailable, KlipRun reads saved history from the loc
 
 **Organize sessions.** Click **Add to project** or the project in a row. Choose **New project… → Create & move** to put the session in a new project immediately. To move several sessions, select them and press **M**. Use **View** to open the destination or **Undo** to restore the previous projects and groups. Your files stay in place.
 
-**Make recurring work easier.** Schedule a routine in Automations and read its report in the Inbox. Pin an important session or follow a notification back to the work that needs you.
+**Make recurring work easier.** Schedule a routine in Automations and read its report in the Inbox. Pin an important session or follow a notification back to the work that needs you. Opening a session on the board marks its notifications as read, and a notification clears by itself once the agent is working again.
+
+**Read a card at a glance.** A card shows how full the model’s context window is when its size is known. Mark a card with a priority: every marker has its own shape and colour, and the edge of the card takes the same colour.
+
+## Your agents in one place
+
+Open **Harness** beside **Settings** to see OpenCode, Codex, Claude Code, Antigravity and Hermes side by side. For each agent it shows whether it is installed, its version, main settings, MCP servers, plugins and skills, with a button that opens its settings folder. API keys, headers and environment values are never shown.
+
+[![Hermes with its watchers, settings, plugins and skills beside the other agents](assets/harness.png)](assets/harness.png)
+
+If an agent is missing, **Install** shows its official install command, asks for confirmation and runs it in a new terminal tab, where you can read it and stop it. Hermes also lists its Codex and OpenCode watchers, which report agent turns to Telegram, and installs a missing one the same way.
 
 ## Live Assistant
 
@@ -60,11 +70,13 @@ One window follows the meeting: pick it, prepare, listen, then review the result
 - **Connect calendar** adds your CalDAV schedule. Enter your HTTPS server and credentials or choose **Import env…**. KlipRun stores the connection in macOS Keychain and reads one calendar. Pick an event to fill in its title, time, location and description. Your calendar stays unchanged.
 - **Prepare** keeps your notes, reports or a project folder together. Ask for a brief before the call. The agent reads relevant passages from the files you add. Choose **Share excerpts only** to limit it to the displayed excerpts.
 - **Live** suggests a reply to the latest question or answers one you type yourself. A reply starts with a sentence or two to say aloud, followed by supporting points. Point at any line in the transcript and click **Answer** for an explanation and a possible response.
+- **Speakers** are told apart by voice. The transcript shows **Speaker 1**, **Speaker 2** and so on. Click a speaker to enter a name, which stays with the saved meeting. Voices are compared on your Mac and are never saved.
 - **Auto answers** replies without a click. It notices questions and requests, waits for a brief pause and stays silent when nothing is needed from you. The line above the reply shows what it is doing. Enter **Your name** in the agent settings so it reacts when someone calls you. Every check counts toward your agent's usage.
 - **Review** summarizes decisions and next steps. Edit the summary, action items, notes and transcript in place, then click **Save** or export text.
 - The bottom bar holds the recording controls, audio source and agent. It remembers the audio source, Auto answers and your model and reasoning effort for each agent. You can switch agents while listening. For OpenCode, choose a model before setting **Effort**. Antigravity includes the level in its model ID.
-- Live Assistant stays above the main KlipRun window when you switch back. **Keep on top** holds it above other apps too.
-- Whisper transcribes audio locally on macOS 13.3 or later after a one-time model download.
+- With the microphone on, **Microphone sensitivity** in the audio settings ignores sound quieter than the marker, such as a noisy room.
+- Live Assistant stays above the main KlipRun window when you switch back. **Keep on top** holds it above other apps too. **Hide from screen sharing** keeps the window out of screen sharing, recordings and screenshots while you still see it. Test it with your call app first.
+- Whisper transcribes audio locally on macOS 13.3 or later after a one-time model download. A separate 27 MB voice model tells callers apart. It downloads with Whisper, or when you start listening if Whisper is already installed.
 
 Each suggestion keeps its question, timestamp, agent, model and the files consulted.
 
