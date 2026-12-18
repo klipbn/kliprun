@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/klipbn/kliprun/releases/download/v1.2.8/KlipRun-1.2.8-macos-arm64.zip"><strong>↓ Download KlipRun 1.2.8 for Mac</strong></a>
+  <a href="https://github.com/klipbn/kliprun/releases/download/v1.2.9/KlipRun-1.2.9-macos-arm64.zip"><strong>↓ Download KlipRun 1.2.9 for Mac</strong></a>
   &nbsp; · &nbsp; <a href="https://github.com/klipbn/kliprun/releases/latest">Release notes &amp; SHA-256</a>
   &nbsp; · &nbsp; <a href="https://github.com/klipbn/kliprun/issues">Support</a>
   <br>
@@ -59,15 +59,16 @@ One window follows the meeting: pick it, prepare, listen, then review the result
 - **Meetings** shows your day and everything you saved. Search transcripts and replies, filter by project, or select several meetings as context for a follow-up. You can open saved meetings while you listen.
 - **Connect calendar** adds your CalDAV schedule. Enter your HTTPS server and credentials or choose **Import env…**. KlipRun stores the connection in macOS Keychain and reads one calendar. Pick an event to fill in its title, time, location and description. Your calendar stays unchanged.
 - **Prepare** keeps your notes, reports or a project folder together. Ask for a brief before the call. The agent reads relevant passages from the files you add. Choose **Share excerpts only** to limit it to the displayed excerpts.
-- **Live** suggests a reply to the latest question or answers one you type yourself. Point at any line in the transcript and click **Answer** for an explanation and a possible response. **Auto answers** waits for a brief pause and combines parts of longer questions.
+- **Live** suggests a reply to the latest question or answers one you type yourself. A reply starts with a sentence or two to say aloud, followed by supporting points. Point at any line in the transcript and click **Answer** for an explanation and a possible response.
+- **Auto answers** replies without a click. It notices questions and requests, waits for a brief pause and stays silent when nothing is needed from you. The line above the reply shows what it is doing. Enter **Your name** in the agent settings so it reacts when someone calls you. Every check counts toward your agent's usage.
 - **Review** summarizes decisions and next steps. Edit the summary, action items, notes and transcript in place, then click **Save** or export text.
-- The bottom bar holds the recording controls, audio source and agent. It remembers your model and reasoning effort for each agent, and you can switch while listening. For OpenCode, choose a model before setting **Effort**. Antigravity includes the level in its model ID.
+- The bottom bar holds the recording controls, audio source and agent. It remembers the audio source, Auto answers and your model and reasoning effort for each agent. You can switch agents while listening. For OpenCode, choose a model before setting **Effort**. Antigravity includes the level in its model ID.
 - Live Assistant stays above the main KlipRun window when you switch back. **Keep on top** holds it above other apps too.
 - Whisper transcribes audio locally on macOS 13.3 or later after a one-time model download.
 
 Each suggestion keeps its question, timestamp, agent, model and the files consulted.
 
-Get consent before recording. KlipRun does not save audio. The selected CLI and its provider receive meeting text and permitted source content when you request assistance or enable automatic answers. They may retain that data.
+Get consent before recording. KlipRun does not save audio. The selected CLI and its provider receive meeting text and permitted source content when you request assistance or while **Auto answers** is on. They may retain that data. With Codex, the MCP servers from your configuration stay off during meetings.
 
 ## Meet the team
 
