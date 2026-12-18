@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/klipbn/kliprun/releases/download/v1.2.10/KlipRun-1.2.10-macos-arm64.zip"><strong>↓ Download KlipRun 1.2.10 for Mac</strong></a>
+  <a href="https://github.com/klipbn/kliprun/releases/download/v1.2.11/KlipRun-1.2.11-macos-arm64.zip"><strong>↓ Download KlipRun 1.2.11 for Mac</strong></a>
   &nbsp; · &nbsp; <a href="https://github.com/klipbn/kliprun/releases/latest">Release notes &amp; SHA-256</a>
   &nbsp; · &nbsp; <a href="https://github.com/klipbn/kliprun/issues">Support</a>
   <br>
@@ -50,7 +50,7 @@ If the OpenCode service is unavailable, KlipRun reads saved history from the loc
 
 **Organize sessions.** Click **Add to project** or the project in a row. Choose **New project… → Create & move** to put the session in a new project immediately. To move several sessions, select them and press **M**. Use **View** to open the destination or **Undo** to restore the previous projects and groups. Your files stay in place.
 
-**Make recurring work easier.** Schedule a routine in Automations and read its report in the Inbox. Pin an important session or follow a notification back to the work that needs you. Opening a session on the board marks its notifications as read, and a notification clears by itself once the agent is working again.
+**Make recurring work easier.** Schedule a routine in Automations and read its report in the Inbox. A routine that was due while your Mac slept starts when it wakes. Pin an important session or follow a notification back to the work that needs you. Opening a session on the board marks its notifications as read, and a notification clears by itself once the agent is working again.
 
 **Read a card at a glance.** A card shows how full the model’s context window is when its size is known. Mark a card with a priority: every marker has its own shape and colour, and the edge of the card takes the same colour.
 
@@ -74,7 +74,7 @@ One window follows the meeting: pick it, prepare, listen, then review the result
 - **Auto answers** replies without a click. It notices questions and requests, waits for a brief pause and stays silent when nothing is needed from you. The line above the reply shows what it is doing. Enter **Your name** in the agent settings so it reacts when someone calls you. Every check counts toward your agent's usage.
 - **Review** summarizes decisions and next steps. Edit the summary, action items, notes and transcript in place, then click **Save** or export text.
 - The bottom bar holds the recording controls, audio source and agent. It remembers the audio source, Auto answers and your model and reasoning effort for each agent. You can switch agents while listening. For OpenCode, choose a model before setting **Effort**. Antigravity includes the level in its model ID.
-- With the microphone on, **Microphone sensitivity** in the audio settings ignores sound quieter than the marker, such as a noisy room.
+- With the microphone on, choose which microphone to listen to in the audio settings. **Microphone sensitivity** below it ignores sound quieter than the marker, such as a noisy room.
 - Live Assistant stays above the main KlipRun window when you switch back. **Keep on top** holds it above other apps too. **Hide from screen sharing** keeps the window out of screen sharing, recordings and screenshots while you still see it. Test it with your call app first.
 - Whisper transcribes audio locally on macOS 13.3 or later after a one-time model download. A separate 27 MB voice model tells callers apart. It downloads with Whisper, or when you start listening if Whisper is already installed.
 
