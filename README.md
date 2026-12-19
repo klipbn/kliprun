@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/klipbn/kliprun/releases/download/v1.2.11/KlipRun-1.2.11-macos-arm64.zip"><strong>↓ Download KlipRun 1.2.11 for Mac</strong></a>
+  <a href="https://github.com/klipbn/kliprun/releases/download/v1.2.12/KlipRun-1.2.12-macos-arm64.zip"><strong>↓ Download KlipRun 1.2.12 for Mac</strong></a>
   &nbsp; · &nbsp; <a href="https://github.com/klipbn/kliprun/releases/latest">Release notes &amp; SHA-256</a>
   &nbsp; · &nbsp; <a href="https://github.com/klipbn/kliprun/issues">Support</a>
   <br>
@@ -43,12 +43,14 @@ If the OpenCode service is unavailable, KlipRun reads saved history from the loc
 | [Sessions](assets/sessions.png) | [Orchestrator](assets/orchestrator.png) |
 | :--- | :--- |
 | [![Project groups and recent sessions](assets/sessions.png)](assets/sessions.png) | [![Coding tasks moving from planning through implementation and review](assets/orchestrator.png)](assets/orchestrator.png) |
-| Group work by project, filter by date and return to a conversation. | Pick an agent and model for each stage. Stop at a review gate before moving on. |
+| Group sessions, tasks, automations and meetings by project, filter by type or date and return to a conversation. | Pick an agent and model for each stage. Stop at a review gate before moving on. |
 | **[Files & Git](assets/git-changes.png)** | **[Usage](assets/usage.png)** |
 | [![A file diff and changes ready to stage](assets/git-changes.png)](assets/git-changes.png) | [![Token activity and usage across agents and projects](assets/usage.png)](assets/usage.png) |
 | Review a diff, stage files and commit. Git features require the macOS Command Line Tools. | Check provider limits and compare token activity by project, agent or model. |
 
 **Organize sessions.** Click **Add to project** or the project in a row. Choose **New project… → Create & move** to put the session in a new project immediately. To move several sessions, select them and press **M**. Use **View** to open the destination or **Undo** to restore the previous projects and groups. Your files stay in place.
+
+**Keep a project together.** The same projects hold Orchestrator tasks, automations and saved meetings. They appear in Sessions beside the conversations, and **All types** narrows the list to one kind. Choose the project in a task, an automation or a meeting, or move its row in Sessions. A session started by a task or an automation takes that item’s project by itself.
 
 **Make recurring work easier.** Schedule a routine in Automations and read its report in the Inbox. A routine that was due while your Mac slept starts when it wakes. Pin an important session or follow a notification back to the work that needs you. Opening a session on the board marks its notifications as read, and a notification clears by itself once the agent is working again.
 
@@ -66,7 +68,7 @@ If an agent is missing, **Install** shows its official install command, asks for
 
 One window follows the meeting: pick it, prepare, listen, then review the result. The latest suggested reply stays large in one place, with the transcript beside it.
 
-- **Meetings** shows your day and everything you saved. Search transcripts and replies, filter by project, or select several meetings as context for a follow-up. You can open saved meetings while you listen.
+- **Meetings** shows your day and everything you saved. Search transcripts and replies, filter by project, or select several meetings as context for a follow-up. Each meeting shows its project, one of those in Sessions. Click it to move the meeting or to create a project. You can open saved meetings while you listen.
 - **Connect calendar** adds your CalDAV schedule. Enter your HTTPS server and credentials or choose **Import env…**. KlipRun stores the connection in macOS Keychain and reads one calendar. Pick an event to fill in its title, time, location and description. Your calendar stays unchanged.
 - **Prepare** keeps your notes, reports or a project folder together. Ask for a brief before the call. The agent reads relevant passages from the files you add. Choose **Share excerpts only** to limit it to the displayed excerpts.
 - **Live** suggests a reply to the latest question or answers one you type yourself. A reply starts with a sentence or two to say aloud, followed by supporting points. Point at any line in the transcript and click **Answer** for an explanation and a possible response.
@@ -75,7 +77,7 @@ One window follows the meeting: pick it, prepare, listen, then review the result
 - **Review** summarizes decisions and next steps. Edit the summary, action items, notes and transcript in place, then click **Save** or export text.
 - The bottom bar holds the recording controls, audio source and agent. It remembers the audio source, Auto answers and your model and reasoning effort for each agent. You can switch agents while listening. For OpenCode, choose a model before setting **Effort**. Antigravity includes the level in its model ID.
 - With the microphone on, choose which microphone to listen to in the audio settings. **Microphone sensitivity** below it ignores sound quieter than the marker, such as a noisy room.
-- Live Assistant stays above the main KlipRun window when you switch back. **Keep on top** holds it above other apps too. **Hide from screen sharing** keeps the window out of screen sharing, recordings and screenshots while you still see it. Test it with your call app first.
+- Live Assistant stays above the main KlipRun window when you switch back. **Keep on top** holds it above other apps too. **Hide from screen sharing** keeps the window out of screen sharing, recordings and screenshots while you still see it. Test it with your call app first. The titles of saved meetings also appear in Sessions in the main window, which a shared screen shows.
 - Whisper transcribes audio locally on macOS 13.3 or later after a one-time model download. A separate 27 MB voice model tells callers apart. It downloads with Whisper, or when you start listening if Whisper is already installed.
 
 Each suggestion keeps its question, timestamp, agent, model and the files consulted.
