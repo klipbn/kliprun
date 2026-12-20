@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/klipbn/kliprun/releases/download/v1.2.16/KlipRun-1.2.16-macos-arm64.zip"><strong>↓ Download KlipRun 1.2.16 for Mac</strong></a>
+  <a href="https://github.com/klipbn/kliprun/releases/download/v1.2.17/KlipRun-1.2.17-macos-arm64.zip"><strong>↓ Download KlipRun 1.2.17 for Mac</strong></a>
   &nbsp; · &nbsp; <a href="https://github.com/klipbn/kliprun/releases/latest">Release notes &amp; SHA-256</a>
   &nbsp; · &nbsp; <a href="https://github.com/klipbn/kliprun/issues">Support</a>
   <br>
@@ -61,6 +61,8 @@ If the OpenCode service is unavailable, KlipRun reads saved history from the loc
 **Close the window without losing work.** KlipRun asks before it closes running agents, unsaved files or a meeting in progress. If its engine stops, it starts again by itself, and your terminals stay open.
 
 **Make recurring work easier.** Schedule a routine in Automations and read its report in the Inbox. A routine that was due while your Mac slept starts when it wakes. Pin an important session or follow a notification back to the work that needs you. Opening a session on the board marks its notifications as read, and a notification clears by itself once the agent is working again.
+
+**Read the whole conversation.** Click a card to open its details. **User** has everything you wrote in the session, **Agents T** everything the agent answered, and **Agent** adds its tool calls, each group on one line that opens on a click. Histories go back to the first message for all four agents and load as you scroll. New messages do not move the text you are reading.
 
 **Read a card at a glance.** A card shows how full the model’s context window is when its size is known. Mark a card with a priority: every marker has its own shape and colour, and the edge of the card takes the same colour.
 
