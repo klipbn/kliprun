@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/klipbn/kliprun/releases/download/v1.2.17/KlipRun-1.2.17-macos-arm64.zip"><strong>↓ Download KlipRun 1.2.17 for Mac</strong></a>
+  <a href="https://github.com/klipbn/kliprun/releases/download/v1.2.18/KlipRun-1.2.18-macos-arm64.zip"><strong>↓ Download KlipRun 1.2.18 for Mac</strong></a>
   &nbsp; · &nbsp; <a href="https://github.com/klipbn/kliprun/releases/latest">Release notes &amp; SHA-256</a>
   &nbsp; · &nbsp; <a href="https://github.com/klipbn/kliprun/issues">Support</a>
   <br>
@@ -68,9 +68,13 @@ If the OpenCode service is unavailable, KlipRun reads saved history from the loc
 
 ## Your agents in one place
 
-Open **Harness** beside **Settings** to see OpenCode, Codex, Claude Code, Antigravity and Hermes side by side. For each agent it shows whether it is installed, its version, main settings, MCP servers, plugins and skills, with a button that opens its settings folder. API keys, headers and environment values are never shown.
+Open **Harness** beside **Settings**. It starts with one table of all MCP servers, where you switch a server on or off for OpenCode, Codex, Claude Code, Antigravity and Hermes. **Differs** finds the servers that are on in one agent and off in another.
 
-[![Hermes with its watchers, settings, plugins and skills beside the other agents](assets/harness.png)](assets/harness.png)
+[![MCP servers of four agents in one table, with a switch for each agent](assets/harness.png)](assets/harness.png)
+
+Each agent also has a page of its own with its version, main settings, plugins and skills, and buttons that open its settings files. Plugins have switches too. OpenCode plugins come with a description and are grouped by what they do, so the ones that only change how the terminal looks are easy to tell apart.
+
+A switch changes one value in the agent’s own settings and leaves the rest of the file as it was. The page says when the change takes effect, and **Undo** brings it back. Before the first change of a day KlipRun keeps a copy of the file on your Mac. API keys, headers and environment values are never shown.
 
 If an agent is missing, **Install** shows its official install command, asks for confirmation and runs it in a new terminal tab, where you can read it and stop it. Hermes also lists its Codex and OpenCode watchers, which report agent turns to Telegram, and installs a missing one the same way.
 
