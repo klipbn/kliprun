@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/klipbn/kliprun/releases/download/v1.2.15/KlipRun-1.2.15-macos-arm64.zip"><strong>↓ Download KlipRun 1.2.15 for Mac</strong></a>
+  <a href="https://github.com/klipbn/kliprun/releases/download/v1.2.16/KlipRun-1.2.16-macos-arm64.zip"><strong>↓ Download KlipRun 1.2.16 for Mac</strong></a>
   &nbsp; · &nbsp; <a href="https://github.com/klipbn/kliprun/releases/latest">Release notes &amp; SHA-256</a>
   &nbsp; · &nbsp; <a href="https://github.com/klipbn/kliprun/issues">Support</a>
   <br>
@@ -48,11 +48,13 @@ If the OpenCode service is unavailable, KlipRun reads saved history from the loc
 | Group sessions, tasks, automations and meetings by project, filter by type or date and return to a conversation. | Pick an agent and model for each stage. Stop at a review gate before moving on. |
 | **[Files & Git](assets/git-changes.png)** | **[Usage](assets/usage.png)** |
 | [![A file diff and changes ready to stage](assets/git-changes.png)](assets/git-changes.png) | [![Token activity and usage across agents and projects](assets/usage.png)](assets/usage.png) |
-| Review a diff, stage files and commit. Git features require the macOS Command Line Tools. | Check provider limits and compare token activity by project, agent or model. |
+| Edit files, review diffs, stage and commit. Git features require the macOS Command Line Tools. | Check provider limits and compare token activity by project, agent or model. |
 
 **Organize sessions.** Click **Add to project** or the project in a row. Choose **New project… → Create & move** to put the session in a new project immediately. To move several sessions, select them and press **M**. Use **View** to open the destination or **Undo** to restore the previous projects and groups. Your files stay in place.
 
 **Keep a project together.** The same projects hold Orchestrator tasks, automations and saved meetings. They appear in Sessions beside the conversations, and **All types** narrows the list to one kind. Choose the project in a task, an automation or a meeting, or move its row in Sessions. A session started by a task or an automation takes that item’s project by itself.
+
+**Keep files and diffs side by side.** In Files, a file, a change and a commit each open in their own tab, and switching between **Files**, **Changes** and **History** leaves the tabs alone. A click opens a preview that the next click replaces. Double-click to keep it. **Open file** leads from a diff to the editor. Files that your agents add, change or remove show up by themselves.
 
 **Let a task run in its own folder.** Every Orchestrator task keeps its plan, reports and prompts in `orchestrator/<task>/` inside the working folder. Git ignores it, and your own files stay as they are. Edit the plan at its gate, and KlipRun offers to save your edit before the agent goes on.
 
