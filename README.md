@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/klipbn/kliprun/releases/download/v1.2.12/KlipRun-1.2.12-macos-arm64.zip"><strong>↓ Download KlipRun 1.2.12 for Mac</strong></a>
+  <a href="https://github.com/klipbn/kliprun/releases/download/v1.2.14/KlipRun-1.2.14-macos-arm64.zip"><strong>↓ Download KlipRun 1.2.14 for Mac</strong></a>
   &nbsp; · &nbsp; <a href="https://github.com/klipbn/kliprun/releases/latest">Release notes &amp; SHA-256</a>
   &nbsp; · &nbsp; <a href="https://github.com/klipbn/kliprun/issues">Support</a>
   <br>
@@ -23,10 +23,12 @@
 ## Get started
 
 1. [Download the Mac app](https://github.com/klipbn/kliprun/releases/latest) and open the **KlipRun** ZIP under **Assets**. GitHub’s automatic “Source code” archives contain this guide and its images.
-2. Drag **KlipRun.app** to **Applications** and open it. The build is locally signed and has not been notarized by Apple. If macOS blocks it, verify the download before choosing **System Settings → Privacy & Security → Open Anyway**.
+2. Drag **KlipRun.app** to **Applications** and open it. The build is signed with KlipRun’s own certificate and has not been notarized by Apple. If macOS blocks it, verify the download before choosing **System Settings → Privacy & Security → Open Anyway**.
 3. Install and sign in to the agents you use. Open **Settings → Agents** to set a custom CLI path. Start a session from the toolbar or find one you already have on the board.
 
 [Claude Code](https://code.claude.com/docs/en/overview) · [Codex](https://developers.openai.com/codex/cli/) · [OpenCode](https://opencode.ai/) · [Antigravity](https://antigravity.google/)
+
+> **Updating to 1.2.14?** macOS asks for screen recording, microphone and folder access one last time. If KlipRun is already on in the list, remove it and add it again. Later updates keep the permissions.
 
 > **Updating from 1.2.2 or earlier?** If the old update check fails, quit KlipRun and replace the app in Applications once. Starting with 1.2.3, **Check for Updates** uses this repository.
 
@@ -51,6 +53,10 @@ If the OpenCode service is unavailable, KlipRun reads saved history from the loc
 **Organize sessions.** Click **Add to project** or the project in a row. Choose **New project… → Create & move** to put the session in a new project immediately. To move several sessions, select them and press **M**. Use **View** to open the destination or **Undo** to restore the previous projects and groups. Your files stay in place.
 
 **Keep a project together.** The same projects hold Orchestrator tasks, automations and saved meetings. They appear in Sessions beside the conversations, and **All types** narrows the list to one kind. Choose the project in a task, an automation or a meeting, or move its row in Sessions. A session started by a task or an automation takes that item’s project by itself.
+
+**Let a task run in its own folder.** Every Orchestrator task keeps its plan, reports and prompts in `orchestrator/<task>/` inside the working folder. Git ignores it, and your own files stay as they are. Edit the plan at its gate, and KlipRun offers to save your edit before the agent goes on.
+
+**Close the window without losing work.** KlipRun asks before it closes running agents, unsaved files or a meeting in progress. If its engine stops, it starts again by itself, and your terminals stay open.
 
 **Make recurring work easier.** Schedule a routine in Automations and read its report in the Inbox. A routine that was due while your Mac slept starts when it wakes. Pin an important session or follow a notification back to the work that needs you. Opening a session on the board marks its notifications as read, and a notification clears by itself once the agent is working again.
 
