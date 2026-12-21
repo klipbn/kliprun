@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/klipbn/kliprun/releases/download/v1.2.22/KlipRun-1.2.22-macos-arm64.zip"><strong>↓ Download KlipRun 1.2.22 for Mac</strong></a>
+  <a href="https://github.com/klipbn/kliprun/releases/download/v1.2.23/KlipRun-1.2.23-macos-arm64.zip"><strong>↓ Download KlipRun 1.2.23 for Mac</strong></a>
   &nbsp; · &nbsp; <a href="https://github.com/klipbn/kliprun/releases/latest">Release notes &amp; SHA-256</a>
   &nbsp; · &nbsp; <a href="https://github.com/klipbn/kliprun/issues">Support</a>
   <br>
@@ -40,7 +40,7 @@ If the OpenCode service is unavailable, KlipRun reads saved history from the loc
 
 ## A day in KlipRun
 
-**Pick up where you left off.** Find a conversation by project or agent in Sessions. Switch to Kanban to see who is working, who needs input and which tasks are done. Open the terminal dock to follow a matching session without losing the board.
+**Pick up where you left off.** Find a conversation by project or agent in Sessions. Switch to Kanban to see who is working, who needs input and which tasks are done. Open the terminal dock to follow a matching session without losing the board. Text you select there with the mouse is copied when you let go.
 
 | [Sessions](assets/sessions.png) | [Orchestrator](assets/orchestrator.png) |
 | :--- | :--- |
@@ -54,7 +54,7 @@ If the OpenCode service is unavailable, KlipRun reads saved history from the loc
 
 **Keep a project together.** The same projects hold Orchestrator tasks, automations and saved meetings. They appear in Sessions beside the conversations, and **All types** narrows the list to one kind. Choose the project in a task, an automation or a meeting, or move its row in Sessions. A session started by a task or an automation takes that item’s project by itself.
 
-**Keep files and diffs side by side.** In Files, a file, a change and a commit each open in their own tab, and switching between **Files**, **Changes** and **History** leaves the tabs alone. A click opens a preview that the next click replaces. Double-click to keep it. **Open file** leads from a diff to the editor. Files that your agents add, change or remove show up by themselves.
+**Keep files and diffs side by side.** In Files, a file, a change and a commit each open in their own tab, and switching between **Files**, **Changes** and **History** leaves the tabs alone. A click opens a preview that the next click replaces. Double-click, ⌘-click, middle-click or choose **Open in New Tab** to keep a file open beside the others. **Open file** leads from a diff to the editor. Files that your agents add, change or remove show up by themselves.
 
 **Let a task run in its own folder.** Every Orchestrator task keeps its plan, reports and prompts in `orchestrator/<task>/` inside the working folder. Git ignores it, and your own files stay as they are. Edit the plan at its gate, and KlipRun offers to save your edit before the agent goes on.
 
@@ -90,7 +90,8 @@ One window follows the meeting: pick it, prepare, listen, then review the result
 - **Live** suggests a reply to the latest question or answers one you type yourself. Press **Suggest reply** as soon as you hear the question. KlipRun finishes recognizing the phrase first. A reply starts with a sentence or two to say aloud, followed by supporting points. Point at any line in the transcript and click **Answer** for an explanation and a possible response.
 - **Speakers** are told apart by voice. The transcript shows **Speaker 1**, **Speaker 2** and so on. Click a speaker to enter a name, which stays with the saved meeting. Voices are compared on your Mac and are never saved.
 - **Auto answers** replies without a click. It notices questions and requests, waits for a brief pause and stays silent when nothing is needed from you. The line above the reply shows what it is doing. Enter **Your name** in **Settings → You** so it reacts when someone calls you. Every check counts toward your agent's usage.
-- **Review** names the meeting, summarizes decisions and open questions and puts agreed next steps into **Action items**. Edit everything in place, then click **Save** or export text.
+- **Review** names the meeting, summarizes decisions and open questions and puts agreed next steps into **Action items**. Choose **Short**, **Detailed** or a summary style of your own, written in your words. Edit everything in place, then click **Save** or export text.
+- **Open in Agent…** hands the meeting to Codex, Claude Code, OpenCode or Antigravity in a new terminal tab. Pick the model, effort and folder, and optionally what to do first, then keep working with the meeting there.
 - **Settings** are in one panel: the gear in **Meetings** or **… → Settings** in a meeting. **Names and terms** tells speech recognition how to spell the people, products and abbreviations of your work. Describe yourself and how you want to be answered, choose the language of replies, and let **Stop** summarize and save the meeting by itself.
 - **A call is not lost.** Closing the window puts it away while the recording goes on, and the **Live** button shows a red dot. If the microphone or the call drops out, the other one is still transcribed and KlipRun reconnects by itself. Until you save, a recovery copy of the text stays on your Mac and comes back as a draft after a crash. You can turn the copy off.
 - The bottom bar holds the recording controls, audio source and agent. It remembers the audio source, Auto answers and your model and reasoning effort for each agent. You can switch agents while listening. For OpenCode, choose a model before setting **Effort**. Antigravity includes the level in its model ID.
