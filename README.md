@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/klipbn/kliprun/releases/download/v1.2.20/KlipRun-1.2.20-macos-arm64.zip"><strong>↓ Download KlipRun 1.2.20 for Mac</strong></a>
+  <a href="https://github.com/klipbn/kliprun/releases/download/v1.2.21/KlipRun-1.2.21-macos-arm64.zip"><strong>↓ Download KlipRun 1.2.21 for Mac</strong></a>
   &nbsp; · &nbsp; <a href="https://github.com/klipbn/kliprun/releases/latest">Release notes &amp; SHA-256</a>
   &nbsp; · &nbsp; <a href="https://github.com/klipbn/kliprun/issues">Support</a>
   <br>
@@ -50,7 +50,7 @@ If the OpenCode service is unavailable, KlipRun reads saved history from the loc
 | [![A file diff and changes ready to stage](assets/git-changes.png)](assets/git-changes.png) | [![Token activity and usage across agents and projects](assets/usage.png)](assets/usage.png) |
 | Edit files, review diffs, stage and commit. Git features require the macOS Command Line Tools. | Check provider limits and compare token activity by project, agent or model. |
 
-**Organize sessions.** Click **Add to project** or the project in a row. Choose **New project… → Create & move** to put the session in a new project immediately. To move several sessions, select them and press **M**. Use **View** to open the destination or **Undo** to restore the previous projects and groups. Your files stay in place.
+**Organize sessions.** Click **Add to project** or the project in a row, or the project under a Kanban card's title. Choose **New project… → Create & move** to put the session in a new project immediately. To move several sessions, select them and press **M**. Use **View** to open the destination or **Undo** to restore the previous projects and groups. Your files stay in place.
 
 **Keep a project together.** The same projects hold Orchestrator tasks, automations and saved meetings. They appear in Sessions beside the conversations, and **All types** narrows the list to one kind. Choose the project in a task, an automation or a meeting, or move its row in Sessions. A session started by a task or an automation takes that item’s project by itself.
 
@@ -105,7 +105,7 @@ Get consent before recording. KlipRun does not save meeting audio. The selected 
 
 ## Meet the team
 
-Office shows the same sessions as characters in a shared space. Choose a room and click an agent to see what it is working on.
+Office shows the same sessions as characters in a shared space. Each one wears a plate with its title, its agent and what it is doing, readable however many agents work. Signs over the heads show who needs permission, an answer or input, and a failed agent stays at its desk with a red plate. Rest the pointer on a coworker for its project, model, context and last reply, or press **N need you** to go through everyone waiting for you. Choose a room and click an agent to open its conversation.
 
 | [Orbital Station](assets/office-orbital.png) | [Greenhouse](assets/office-greenhouse.png) |
 | :---: | :---: |
