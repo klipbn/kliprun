@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/klipbn/kliprun/releases/download/v1.2.24/KlipRun-1.2.24-macos-arm64.zip"><strong>↓ Download KlipRun 1.2.24 for Mac</strong></a>
+  <a href="https://github.com/klipbn/kliprun/releases/download/v1.2.25/KlipRun-1.2.25-macos-arm64.zip"><strong>↓ Download KlipRun 1.2.25 for Mac</strong></a>
   &nbsp; · &nbsp; <a href="https://github.com/klipbn/kliprun/releases/latest">Release notes &amp; SHA-256</a>
   &nbsp; · &nbsp; <a href="https://github.com/klipbn/kliprun/issues">Support</a>
   <br>
@@ -50,11 +50,15 @@ If the OpenCode service is unavailable, KlipRun reads saved history from the loc
 | [![A file diff and changes ready to stage](assets/git-changes.png)](assets/git-changes.png) | [![Token activity and usage across agents and projects](assets/usage.png)](assets/usage.png) |
 | Edit files, review diffs, stage and commit. Git features require the macOS Command Line Tools. | Check provider limits and compare token activity by project, agent or model. |
 
-**Organize sessions.** Click **Add to project** or the project in a row, or the project under a Kanban card's title. Choose **New project… → Create & move** to put the session in a new project immediately. To move several sessions, select them and press **M**. Use **View** to open the destination or **Undo** to restore the previous projects and groups. Your files stay in place.
+**Organize sessions.** Click **Add to project** or the project in a row, or the project under a Kanban card's title. Choose **New project… → Create & move** to put the session in a new project immediately. To move several sessions, select them and press **M**. Use **View** to open the destination or **Undo** to restore the previous projects and groups. Your files stay in place. To rename a row, point at it and click the pencil: the new title appears everywhere in KlipRun, and the agent keeps its own.
 
 **Keep a project together.** The same projects hold Orchestrator tasks, automations and saved meetings. They appear in Sessions beside the conversations, and **All types** narrows the list to one kind. Choose the project in a task, an automation or a meeting, or move its row in Sessions. A session started by a task or an automation takes that item’s project by itself.
 
-**Keep files and diffs side by side.** In Files, a file, a change and a commit each open in their own tab, and switching between **Files**, **Changes** and **History** leaves the tabs alone. A click opens a preview that the next click replaces. Double-click, ⌘-click, middle-click or choose **Open in New Tab** to keep a file open beside the others. **Open file** leads from a diff to the editor. Files that your agents add, change or remove show up by themselves.
+**Edit your projects in the same window.** Files keeps up to 20 folders open in one tree, and files, changes and commits share the tabs. **Open File**, **Open Folder**, **Recent** and a field that finds a file by its name (⌘P) are always at the top. **Split Editor** shows two files side by side. ⇧⌘F searches the text of every open folder, and ⇧⌘H replaces it after showing you each change. A click opens a preview that the next click replaces. Double-click, ⌘-click, middle-click or choose **Open in New Tab** to keep a file open. Files that your agents add, change or remove show up by themselves.
+
+[![Two files side by side, with three folders open in one tree](assets/git-files.png)](assets/git-files.png)
+
+**Open a file from Finder.** Choose **Open With → KlipRun**, or drop files and folders on the window or on the KlipRun icon in the Dock. KlipRun never makes itself the default app, but macOS gives it files that no other app on your Mac opens.
 
 **Let a task run in its own folder.** Every Orchestrator task keeps its plan, reports and prompts in `orchestrator/<task>/` inside the working folder. Git ignores it, and your own files stay as they are. Edit the plan at its gate, and KlipRun offers to save your edit before the agent goes on.
 
@@ -64,7 +68,7 @@ If the OpenCode service is unavailable, KlipRun reads saved history from the loc
 
 **Read the whole conversation.** Click a card to open its details. **User** has everything you wrote in the session, **Agents T** everything the agent answered, and **Agent** adds its tool calls, each group on one line that opens on a click. Histories go back to the first message for all four agents and load as you scroll. New messages do not move the text you are reading.
 
-**Go from a message to the work.** **Answer** on one of your messages shows the agent’s answer to it, and **Request** on a reply leads back. Files the agent links in a reply open in Files, each in a tab of its own; images, PDFs and office documents open in their Mac app. The folder under the title opens the session’s folder in Files, with or without Git. The terminal button on a card brings its agent’s tab to the front, in KlipRun or iTerm2, or continues a finished session in a new tab. An agent that is still working is never started twice.
+**Go from a message to the work.** **Answer** on one of your messages shows the agent’s answer to it, and **Request** on a reply leads back. Files the agent links in a reply open in Files, each in a tab of its own; PDFs and office documents open in their Mac app. The folder under the title opens the session’s folder in Files, with or without Git. The terminal button on a card brings its agent’s tab to the front, in KlipRun or iTerm2, or continues a finished session in a new tab. An agent that is still working is never started twice.
 
 **Read a card at a glance.** A card shows how full the model’s context window is when its size is known. Mark a card with a priority: every marker has its own shape and colour, and the edge of the card takes the same colour.
 
@@ -87,7 +91,7 @@ One window follows the meeting: pick it, prepare, listen, then review the result
 - **Meetings** shows your day and everything you saved. Search transcripts and replies, filter by project, or select several meetings as context for a follow-up. Each meeting shows its project, one of those in Sessions. Click it to move the meeting or to create a project. You can open saved meetings while you listen. Right-click one to export or delete it.
 - **Connect calendar** adds your CalDAV schedule. Enter your HTTPS server and credentials or choose **Import env…**. KlipRun stores the connection in macOS Keychain and reads one calendar. Pick an event to fill in its title, time, location and description. Times are in your time zone, declined meetings are left out and the schedule stays up to date while the window is open. Your calendar stays unchanged.
 - **Prepare** keeps your notes, reports or a project folder together. Drop files on the window and ask for a brief before the call. The agent reads relevant passages from the files you add. Choose **Share excerpts only** to limit it to the displayed excerpts.
-- **Live** suggests a reply to the latest question or answers one you type yourself. Press **Suggest reply** as soon as you hear the question. KlipRun finishes recognizing the phrase first. A reply starts with a sentence or two to say aloud, followed by supporting points. Point at any line in the transcript and click **Answer** for an explanation and a possible response.
+- **Live** suggests a reply to the latest question or answers one you type yourself. Press **Suggest reply** as soon as you hear the question. KlipRun finishes recognizing the phrase first. A reply starts with a sentence or two to say aloud, followed by supporting points. The transcript follows the newest words and stays where you are when you scroll back. Point at any line in it and click **Answer** for an explanation and a possible response.
 - **Speakers** are told apart by voice. The transcript shows **Speaker 1**, **Speaker 2** and so on. Click a speaker to enter a name, which stays with the saved meeting. Voices are compared on your Mac and are never saved.
 - **Auto answers** replies without a click. It notices questions and requests, waits for a brief pause and stays silent when nothing is needed from you. The line above the reply shows what it is doing. Enter **Your name** in **Settings → You** so it reacts when someone calls you. Every check counts toward your agent's usage.
 - **Review** names the meeting, summarizes decisions and open questions and puts agreed next steps into **Action items**. Choose **Short**, **Detailed** or a summary style of your own, written in your words. Edit everything in place, then click **Save** or export text.
