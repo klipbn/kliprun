@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/klipbn/kliprun/releases/download/v1.2.26/KlipRun-1.2.26-macos-arm64.zip"><strong>↓ Download KlipRun 1.2.26 for Mac</strong></a>
+  <a href="https://github.com/klipbn/kliprun/releases/download/v1.2.27/KlipRun-1.2.27-macos-arm64.zip"><strong>↓ Download KlipRun 1.2.27 for Mac</strong></a>
   &nbsp; · &nbsp; <a href="https://github.com/klipbn/kliprun/releases/latest">Release notes &amp; SHA-256</a>
   &nbsp; · &nbsp; <a href="https://github.com/klipbn/kliprun/issues">Support</a>
   <br>
@@ -37,6 +37,8 @@
 Open **Sessions** and choose **OpenCode** to find and resume a saved conversation. Migrated sessions appear once. For new tabs and resumed OpenCode 2 sessions, KlipRun looks for `opencode2` first, then `opencode`. You can choose a specific CLI in **Settings → Agents → OpenCode**.
 
 **Open in Agent**, Orchestrator, automations in a terminal tab and Telegram work with OpenCode’s own background service. Leave `--standalone` and `--server` out of its **Args** in **Settings → Agents** to use them.
+
+In **Kanban** and **Office** a window of OpenCode gets its card with the first message you send there. After `/new` the card follows you to the new session. OpenCode does not say which window shows which session, so with several windows open in one folder KlipRun goes by time and can keep the card of a session you have left.
 
 If the OpenCode service is unavailable, KlipRun reads saved history from the local database. Open terminal cards show **Status unknown** and usage may be incomplete until the service reconnects.
 
