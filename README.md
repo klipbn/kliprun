@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/klipbn/kliprun/releases/download/v1.2.25/KlipRun-1.2.25-macos-arm64.zip"><strong>↓ Download KlipRun 1.2.25 for Mac</strong></a>
+  <a href="https://github.com/klipbn/kliprun/releases/download/v1.2.26/KlipRun-1.2.26-macos-arm64.zip"><strong>↓ Download KlipRun 1.2.26 for Mac</strong></a>
   &nbsp; · &nbsp; <a href="https://github.com/klipbn/kliprun/releases/latest">Release notes &amp; SHA-256</a>
   &nbsp; · &nbsp; <a href="https://github.com/klipbn/kliprun/issues">Support</a>
   <br>
@@ -35,6 +35,8 @@
 ### OpenCode 2
 
 Open **Sessions** and choose **OpenCode** to find and resume a saved conversation. Migrated sessions appear once. For new tabs and resumed OpenCode 2 sessions, KlipRun looks for `opencode2` first, then `opencode`. You can choose a specific CLI in **Settings → Agents → OpenCode**.
+
+**Open in Agent**, Orchestrator, automations in a terminal tab and Telegram work with OpenCode’s own background service. Leave `--standalone` and `--server` out of its **Args** in **Settings → Agents** to use them.
 
 If the OpenCode service is unavailable, KlipRun reads saved history from the local database. Open terminal cards show **Status unknown** and usage may be incomplete until the service reconnects.
 
@@ -83,6 +85,19 @@ Each agent also has a page of its own with its version, main settings, plugins a
 A switch changes one value in the agent’s own settings and leaves the rest of the file as it was. The page says when the change takes effect, and **Undo** brings it back. Before the first change of a day KlipRun keeps a copy of the file on your Mac. API keys, headers and environment values are never shown.
 
 If an agent is missing, **Install** shows its official install command, asks for confirmation and runs it in a new terminal tab, where you can read it and stop it. Hermes also lists its Codex and OpenCode watchers, which report agent turns to Telegram, and installs a missing one the same way.
+
+## From your phone
+
+Connect a Telegram bot of your own in **Settings → Telegram** and follow your agents away from the desk. It is off until you do.
+
+- **A topic for every session.** You see how long the agent has been working and with which tools, read its answers and write to it, also while it works. Its questions and requests for permission come with the same choices as in the terminal. A finished session goes on in a new tab.
+- **All of them at a glance.** `/sessions` shows who waits for you and for what, who works, and the last words of each. The list keeps itself up to date. `/usage` and `/stats` show limits, tokens and time.
+- **New tasks.** Write in a new topic, then choose the project and the agent. The tab opens behind the others and leaves your screen and keyboard alone.
+- **Topics do not pile up.** The topic of a session is deleted a minute after you close the session on the Mac. `/close` closes it from the phone, after asking you.
+
+To set it up, send `/newbot` to [@BotFather](https://t.me/BotFather) and paste the token into KlipRun. Scan the code with the phone and press **Start**. Make a bot for KlipRun alone, because Telegram gives the messages of a bot to one program only. Then choose **All projects** or tick only some folders. No session is sent before that.
+
+The bot listens to one person, and KlipRun opens no port on your Mac. It answers while KlipRun is open and the Mac is awake. Chats with bots are not end-to-end encrypted: Telegram stores the titles, prompts, answers, questions and commands that the bot sends. Whoever gets into your Telegram account can give tasks to your agents, so turn on Two-Step Verification there.
 
 ## Live Assistant
 
