@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/klipbn/kliprun/releases/download/v1.2.28/KlipRun-1.2.28-macos-arm64.zip"><strong>↓ Download KlipRun 1.2.28 for Mac</strong></a>
+  <a href="https://github.com/klipbn/kliprun/releases/download/v1.2.29/KlipRun-1.2.29-macos-arm64.zip"><strong>↓ Download KlipRun 1.2.29 for Mac</strong></a>
   &nbsp; · &nbsp; <a href="https://github.com/klipbn/kliprun/releases/latest">Release notes &amp; SHA-256</a>
   &nbsp; · &nbsp; <a href="https://github.com/klipbn/kliprun/issues">Support</a>
   <br>
@@ -119,7 +119,7 @@ One window follows the meeting: pick it, prepare, listen, then review the result
 - With the microphone on, choose which one to listen to in **Settings → Audio**. **System default** follows a new headset during the call. **Microphone sensitivity** below it ignores sound quieter than the marker, such as a noisy room.
 - Live Assistant stays above the main KlipRun window when you switch back. **Keep on top** holds it above other apps too, on every desktop and over a call in full screen. Its buttons leave the keyboard to the call. **Hide to menu bar** puts the window away, and a click on the waveform icon in the menu bar brings it back. You can also minimize it to the Dock. **Hide from screen sharing** keeps the window out of screen sharing, recordings and screenshots while you still see it. Test it with your call app first. The titles of saved meetings also appear in Sessions in the main window, which a shared screen shows.
 - **Voice** says text in a copy of your own voice, in a call or as an audio message for a chat. It is off until you turn it on in **Settings → Voice**. You record your voice in KlipRun by reading three short texts aloud, and audio files cannot be imported, so nobody else's voice can be copied. Nothing is spoken without your click, and Esc stops it from any app. Calls hear it through the free BlackHole 2ch driver. Once you stop the meeting and the call no longer listens, KlipRun lets go of your microphone. Voice needs macOS 14 or later and a one-time download of about 3 GB, and everything runs on your Mac. Tell the people you talk to that some phrases are spoken by a copy of your voice.
-- Whisper transcribes audio locally on macOS 13.3 or later after a one-time model download. A separate 27 MB voice model tells callers apart. A 0.9 MB speech detector keeps key clicks, breaths and most coughs from turning into words nobody said. Both download with Whisper, or when you start listening if Whisper is already installed.
+- **Speech is recognized on your Mac**, on macOS 13.3 or later, after a one-time model download. Choose the model in **Settings → Audio**: Whisper in three sizes, or TinyASR, a quick 39 MB model for Russian, English and Ukrainian. Every new part of a long line is heard together with the words before it, so the text gets better while the person is still talking. A separate 27 MB voice model tells callers apart. A 0.9 MB speech detector keeps key clicks, breaths and most coughs from turning into words nobody said. Both download with the speech model, or when you start listening if you already have it.
 
 Each suggestion keeps its question, timestamp, agent, model and the files consulted.
 
