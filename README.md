@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/klipbn/kliprun/releases/download/v1.2.29/KlipRun-1.2.29-macos-arm64.zip"><strong>↓ Download KlipRun 1.2.29 for Mac</strong></a>
+  <a href="https://github.com/klipbn/kliprun/releases/download/v1.2.30/KlipRun-1.2.30-macos-arm64.zip"><strong>↓ Download KlipRun 1.2.30 for Mac</strong></a>
   &nbsp; · &nbsp; <a href="https://github.com/klipbn/kliprun/releases/latest">Release notes &amp; SHA-256</a>
   &nbsp; · &nbsp; <a href="https://github.com/klipbn/kliprun/issues">Support</a>
   <br>
@@ -54,11 +54,11 @@ If the OpenCode service is unavailable, KlipRun reads saved history from the loc
 | [![A file diff and changes ready to stage](assets/git-changes.png)](assets/git-changes.png) | [![Token activity and usage across agents and projects](assets/usage.png)](assets/usage.png) |
 | Edit files, review diffs, stage and commit. Git features require the macOS Command Line Tools. | Check provider limits and compare token activity by project, agent or model. |
 
-**Organize sessions.** Click **Add to project** or the project in a row, or the project under a Kanban card's title. Choose **New project… → Create & move** to put the session in a new project immediately. To move several sessions, select them and press **M**. Use **View** to open the destination or **Undo** to restore the previous projects and groups. Your files stay in place. To rename a row, point at it and click the pencil: the new title appears everywhere in KlipRun, and the agent keeps its own.
+**Organize sessions.** Click **Add to project** or the project in a row, or the project under a Kanban card's title. Choose **New project… → Create & move** to put the session in a new project immediately. To move several sessions, select them and press **M**. Use **View** to open the destination or **Undo** to restore the previous projects and groups. The pencil beside a project or a group renames it, and the bin deletes it after asking you: its sessions stay. Your files stay in place. To rename a session, point at its row and click the pencil: the new title appears everywhere in KlipRun, and the agent keeps its own.
 
 **Keep a project together.** The same projects hold Orchestrator tasks, automations and saved meetings. They appear in Sessions beside the conversations, and **All types** narrows the list to one kind. Choose the project in a task, an automation or a meeting, or move its row in Sessions. A session started by a task or an automation takes that item’s project by itself.
 
-**Edit your projects in the same window.** Files keeps up to 20 folders open in one tree, and files, changes and commits share the tabs. **Open File**, **Open Folder**, **Recent** and a field that finds a file by its name (⌘P) are always at the top. **Split Editor** shows two files side by side. ⇧⌘F searches the text of every open folder, and ⇧⌘H replaces it after showing you each change. A click opens a preview that the next click replaces. Double-click, ⌘-click, middle-click or choose **Open in New Tab** to keep a file open. Files that your agents add, change or remove show up by themselves.
+**Edit your projects in the same window.** Files keeps up to 20 folders open in one tree, and files, changes and commits share the tabs. **Open File**, **Open Folder**, **Recent** and a field that finds a file by its name (⌘P) are always at the top. **Split Editor** shows two files side by side. ⇧⌘F searches the text of every open folder, and ⇧⌘H replaces it after showing you each change. A click opens a preview that the next click replaces. Double-click, ⌘-click, middle-click or choose **Open in New Tab** to keep a file open. Files that your agents add, change or remove show up by themselves. If one changes a file you are editing, KlipRun says so and writes over nothing: compare both texts, take the new one or keep yours.
 
 [![Two files side by side, with three folders open in one tree](assets/git-files.png)](assets/git-files.png)
 
@@ -68,13 +68,13 @@ If the OpenCode service is unavailable, KlipRun reads saved history from the loc
 
 **Close the window without losing work.** KlipRun asks before it closes running agents, unsaved files or a meeting in progress. If its engine stops, it starts again by itself, and your terminals stay open. Text you type into a new task or automation waits there until you save it or quit. When you open KlipRun again, the sessions you have read stay read and the panels keep their sizes.
 
-**Make recurring work easier.** Schedule a routine in Automations and read its report in the Inbox. A routine that was due while your Mac slept starts when it wakes. Pin an important session or follow a notification back to the work that needs you. Opening a session on the board marks its notifications as read, and a notification clears by itself once the agent is working again.
+**Make recurring work easier.** Schedule a routine in Automations and read its report in the Inbox. A routine that was due while your Mac slept starts when it wakes, and one whose agent is still working is not started twice. **Continue in terminal** goes on in the session of a run, also after a timeout. Pin an important session or follow a notification back to the work that needs you. Opening a session on the board marks its notifications as read, and a notification clears by itself once the agent is working again.
 
 **Read the whole conversation.** Click a card to open its details. **User** has everything you wrote in the session, **Agents T** everything the agent answered, and **Agent** adds its tool calls, each group on one line that opens on a click. Histories go back to the first message for all four agents and load as you scroll. New messages do not move the text you are reading.
 
 **Go from a message to the work.** **Answer** on one of your messages shows the agent’s answer to it, and **Request** on a reply leads back. Files the agent links in a reply open in Files, each in a tab of its own; PDFs and office documents open in their Mac app. The folder under the title opens the session’s folder in Files, with or without Git. The terminal button on a card brings its agent’s tab to the front, in KlipRun or iTerm2, or continues a finished session in a new tab. An agent that is still working is never started twice. If an agent cannot start, its tab stays open and shows the reason.
 
-**Read a card at a glance.** A card shows how full the model’s context window is when its size is known. Mark a card with a priority: every marker has its own shape and colour, and the edge of the card takes the same colour.
+**Read a card at a glance.** A card shows how full the model’s context window is when its size is known. Mark a card with a priority: every marker has its own shape and colour, and the edge of the card takes the same colour. A card you drag keeps its place until it leaves the column.
 
 ## Your agents in one place
 
