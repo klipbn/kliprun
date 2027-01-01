@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/klipbn/kliprun/releases/download/v1.2.30/KlipRun-1.2.30-macos-arm64.zip"><strong>↓ Download KlipRun 1.2.30 for Mac</strong></a>
+  <a href="https://github.com/klipbn/kliprun/releases/download/v1.3.0/KlipRun-1.3.0-macos-arm64.zip"><strong>↓ Download KlipRun 1.3.0 for Mac</strong></a>
   &nbsp; · &nbsp; <a href="https://github.com/klipbn/kliprun/releases/latest">Release notes &amp; SHA-256</a>
   &nbsp; · &nbsp; <a href="https://github.com/klipbn/kliprun/issues">Support</a>
   <br>
@@ -87,6 +87,21 @@ Each agent also has a page of its own with its version, main settings, plugins a
 A switch changes one value in the agent’s own settings and leaves the rest of the file as it was. The page says when the change takes effect, and **Undo** brings it back. Before the first change of a day KlipRun keeps a copy of the file on your Mac. API keys, headers and environment values are never shown.
 
 If an agent is missing, **Install** shows its official install command, asks for confirmation and runs it in a new terminal tab, where you can read it and stop it. Hermes also lists its Codex and OpenCode watchers, which report agent turns to Telegram, and installs a missing one the same way.
+
+### Marketplace
+
+Add skills, MCP servers, plugins, subagents, rules and settings to your agents without opening a settings file. Go to **Harness → Marketplace**, press **Install** and tick the agents. KlipRun recognizes what they already have, says when there is a newer version and takes an item out again.
+
+| [Marketplace](assets/marketplace.png) | [Popular skills](assets/popular-skills.png) |
+| :--- | :--- |
+| [![Skills and servers of a repository with the agents that have them](assets/marketplace.png)](assets/marketplace.png) | [![Claude Code plugins with their installs, and collections of other authors](assets/popular-skills.png)](assets/popular-skills.png) |
+| Items from Git repositories: the public [kliprun-marketplace](https://github.com/klipbn/kliprun-marketplace) and those you add, private ones too. | Anthropic’s marketplace of more than 300 Claude Code plugins, the most installed first, and well-known collections of other authors. |
+
+- **Look before you install.** The dialog shows the text, the files and what an item runs. KlipRun does not check what others have written, and your agents run servers and plugins with the rights of your account.
+- **Your own version stays.** An item that differs from the one in the repository is replaced only after you have ticked that agent. Skills, subagents and the code of plugins then go to the Trash.
+- **Share your own.** **Only on this Mac** lists what none of your repositories has. **Send to Git** opens a merge request or a pull request with one of these items and uses the sign-in your Mac already has. Before anything leaves, you see the files, the text of the request and what looks private. After the merge everybody who has the repository in KlipRun can install it.
+
+These pages need Git, which comes with the macOS Command Line Tools. **Repositories** also names one that only colleagues of KlipRun’s author can read. Nothing depends on it, and you can take it off the list.
 
 ## From your phone
 
